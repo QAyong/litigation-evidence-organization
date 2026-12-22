@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "format": "compiled",
+  "id": "p51713874925a4c568483af5fb04cb4cb.litigation-evidence-organization",
+  "name": "诉讼证据整理",
+  "description": "按待证事实组织民事、刑事和行政案件材料，生成双版证据清单、电子版和双面打印版 PDF 证据册。",
+  "author": "QAyong",
+  "icon": "icon.svg",
+  "version": "1.0.0",
+  "apiVersion": 4,
+  "engines": {
+    "lexora": ">=0.9.0 <1.0.0"
+  },
+  "categories": [
+    "法律"
+  ],
+  "tags": [
+    "诉讼",
+    "证据清单",
+    "证据册",
+    "材料编目"
+  ],
+  "permissions": {},
+  "contributes": {
+    "skills": [
+      {
+        "id": "p51713874925a4c568483af5fb04cb4cb.litigation-evidence-organization.evidence",
+        "path": "litigation-evidence-organization/SKILL.md"
+      }
+    ]
+  }
+}

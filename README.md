@@ -2,7 +2,11 @@
 
 面向中国大陆民事、刑事和行政案件的中文 Agent Skill。可以从混合材料开始整理，也可以从已有材料库直接制作证据清单或证据册。
 
-## 使用方法
+## XTLaw 安装
+
+使用 XTLaw 0.9.0 或更高的 0.x 版。上架后可在插件市场搜索「诉讼证据整理」，也可从 [Releases](https://github.com/QAyong/litigation-evidence-organization/releases) 下载 `.lexora-extension` 文件并在本地导入。启用后直接在对话中描述任务。安装包包含技能、参考文档和脚本，Python 和下方列出的可选依赖需单独准备。
+
+## 通用安装与使用方法
 
 ```bash
 git clone https://github.com/QAyong/litigation-evidence-organization.git
@@ -39,6 +43,10 @@ python -m pip install PyMuPDF Pillow
 - 图片识读和法律检索取决于客户端能力。法源未核实时仅按事实暂分，证明责任待核。
 - 将案卷和生成结果保存在仓库外。使用云端模型或服务前，确认相关材料的保密要求与授权范围。
 - 文件哈希核验只说明副本与源文件的字节是否一致。提交前请人工核对材料完整性、证据内容、法源、页码及实际提交范围。
+
+## 构建与发布 XTLaw 包
+
+在仓库根目录运行 `python3 xtlaw/build.py v1.0.0`，产物位于 `dist/`。发布新版时更新 `xtlaw/extension.json` 的版本号，保留插件和技能 ID。新增配套文件时同步更新 `xtlaw/build.py` 中的文件清单。推送与版本对应的 `vX.Y.Z` 标签后，GitHub Actions 构建安装包并创建正式 Release。市场检查新版本后发起审核 PR，审核合并后用户可在市场更新。
 
 ## 许可证
 
