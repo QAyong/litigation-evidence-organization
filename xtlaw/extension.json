@@ -6,10 +6,10 @@
   "description": "按待证事实组织民事、刑事和行政案件材料，生成双版证据清单、电子版和双面打印版 PDF 证据册。",
   "author": "QAyong",
   "icon": "icon.svg",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "apiVersion": 4,
   "engines": {
-    "lexora": ">=0.9.0 <1.0.0"
+    "lexora": ">=0.7.2 <1.0.0"
   },
   "categories": [
     "法律"
